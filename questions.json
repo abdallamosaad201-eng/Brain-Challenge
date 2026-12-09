@@ -1,0 +1,162 @@
+[
+  {
+    "category": "Logic",
+    "question_en": "Which number comes next: 2, 4, 8, 16?",
+    "question_ar": "ما الرقم التالي: 2، 4، 8، 16؟",
+    "options_en": [
+      "18",
+      "24",
+      "32",
+      "36"
+    ],
+    "options_ar": [
+      "18",
+      "24",
+      "32",
+      "36"
+    ],
+    "answer": 2,
+    "explanation_en": "Each number is doubled.",
+    "explanation_ar": "كل رقم يساوي ضعف السابق."
+  },
+  {
+    "category": "Math",
+    "question_en": "What is 15 + 27?",
+    "question_ar": "ما ناتج 15 + 27؟",
+    "options_en": [
+      "32",
+      "42",
+      "47",
+      "52"
+    ],
+    "options_ar": [
+      "32",
+      "42",
+      "47",
+      "52"
+    ],
+    "answer": 1,
+    "explanation_en": "15 + 27 = 42.",
+    "explanation_ar": "15 + 27 = 42."
+  },
+  {
+    "category": "General",
+    "question_en": "Which planet is called the Red Planet?",
+    "question_ar": "أي كوكب يُسمى الكوكب الأحمر؟",
+    "options_en": [
+      "Venus",
+      "Mars",
+      "Jupiter",
+      "Mercury"
+    ],
+    "options_ar": [
+      "الزهرة",
+      "المريخ",
+      "المشتري",
+      "عطارد"
+    ],
+    "answer": 1,
+    "explanation_en": "Mars appears red because of iron oxide.",
+    "explanation_ar": "يبدو المريخ أحمر بسبب أكسيد الحديد."
+  },
+  {
+    "category": "Logic",
+    "question_en": "Find the odd one: apple, banana, carrot, orange.",
+    "question_ar": "حدد المختلف: تفاح، موز، جزر، برتقال.",
+    "options_en": [
+      "Apple",
+      "Banana",
+      "Carrot",
+      "Orange"
+    ],
+    "options_ar": [
+      "تفاح",
+      "موز",
+      "جزر",
+      "برتقال"
+    ],
+    "answer": 2,
+    "explanation_en": "Carrot is a vegetable.",
+    "explanation_ar": "الجزر من الخضروات."
+  },
+  {
+    "category": "Math",
+    "question_en": "What is 9 × 7?",
+    "question_ar": "ما ناتج 9 × 7؟",
+    "options_en": [
+      "56",
+      "63",
+      "72",
+      "79"
+    ],
+    "options_ar": [
+      "56",
+      "63",
+      "72",
+      "79"
+    ],
+    "answer": 1,
+    "explanation_en": "9 multiplied by 7 equals 63.",
+    "explanation_ar": "9 مضروباً في 7 يساوي 63."
+  },
+  {
+    "category": "General",
+    "question_en": "How many sides does a hexagon have?",
+    "question_ar": "كم ضلعاً للشكل السداسي؟",
+    "options_en": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "options_ar": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "answer": 1,
+    "explanation_en": "A hexagon has six sides.",
+    "explanation_ar": "الشكل السداسي له ستة أضلاع."
+  },
+  {
+    "category": "General",
+    "question_en": "Which gas do plants absorb?",
+    "question_ar": "أي غاز تمتصه النباتات؟",
+    "options_en": [
+      "Oxygen",
+      "Carbon dioxide",
+      "Nitrogen",
+      "Hydrogen"
+    ],
+    "options_ar": [
+      "الأكسجين",
+      "ثاني أكسيد الكربون",
+      "النيتروجين",
+      "الهيدروجين"
+    ],
+    "answer": 1,
+    "explanation_en": "Plants use carbon dioxide in photosynthesis.",
+    "explanation_ar": "تستخدم النباتات ثاني أكسيد الكربون في البناء الضوئي."
+  },
+  {
+    "category": "Math",
+    "question_en": "What is half of 86?",
+    "question_ar": "ما نصف 86؟",
+    "options_en": [
+      "42",
+      "43",
+      "44",
+      "46"
+    ],
+    "options_ar": [
+      "42",
+      "43",
+      "44",
+      "46"
+    ],
+    "answer": 1,
+    "explanation_en": "86 divided by 2 is 43.",
+    "explanation_ar": "86 مقسوماً على 2 يساوي 43."
+  }
+]
